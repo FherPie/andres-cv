@@ -35,7 +35,16 @@ a { color: inherit; }
 .profile-img {  object-fit: cover; max-width: 300px; border-radius: 26px; border: 1px solid rgba(181,138,255,.35); box-shadow: 0 25px 80px rgba(84,37,217,.25); }
 .profile-img-line { height: 6px; background: linear-gradient(90deg,#5425d9,#b58aff); border-radius: 20px; }
 .btn { border-radius: 12px; }
-.btn-primary { background: linear-gradient(110deg,#5425d9,#792eff); border: 1px solid #8d5aff; color: white; box-shadow: 0 8px 28px rgba(84,37,217,.25); }
+.profile-btn { background: linear-gradient(110deg,#5425d9,#792eff); border: 1px solid #8d5aff; color: white; box-shadow: 0 8px 28px rgba(84,37,217,.25); }
+.btn-whatsapp 
+{ background: linear-gradient(110deg,#0e5b04,#045623); border: 1px solid #05391b;
+ color: white; box-shadow: 0 8px 28px rgba(37, 217, 121, 0.25); }
+
+.link-whatsapp { color: #5ec62e; font-weight: 700; }
+
+.btn-primary {
+   background: linear-gradient(110deg,#5425d9,#792eff); 
+   border: 1px solid #8d5aff; color: white !important; box-shadow: 0 8px 28px rgba(84,37,217,.25); }
 .btn-ghost { border-color: rgba(181,138,255,.55); color: #d9caff; }
 .btn:hover { box-shadow: 0 12px 35px rgba(121,46,255,.28); }
 .hero-stats strong { color: #b58aff; }
@@ -53,9 +62,9 @@ a { color: inherit; }
 .solution-card h3, .project-card h3 { color:#f4efff; font-size:21px; margin:18px 0 10px; }
 .solution-card p, .project-card p, .about-copy p { color:#bdb7d2; line-height:1.7; }
 .solution-price { display:block; margin:20px 0 14px; color:#c7aaff; font-weight:700; }
-.text-link { color:#b58aff; font-weight:700; }
+.text-link { color:#eee5ff; font-weight:700; }
 .ortoaura { background: radial-gradient(ellipse at 50% 0%,rgba(84,37,217,.22),transparent 55%),#0d0b1d; border-color:rgba(181,138,255,.16); }
-.ortoaura-title { color:#c4a7ff; }
+.ortoaura-title { color:#e7e6e7; }
 .ortoaura-tagline { color:#c4bfd7; }
 .shot { background:#111126; border-color:rgba(181,138,255,.24); }
 .shot-bar { background:rgba(121,46,255,.12); }
