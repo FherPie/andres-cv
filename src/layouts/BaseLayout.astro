@@ -1,20 +1,108 @@
 ---
+
+interface Props {
+  title: string;
+  description: string;
+  image?: string;
+  imageAlt?: string;
+  schema?: Record<string, any> | Record<string, any>[];
+}
+const siteUrl = Astro.site?.toString().replace(/\/$/, '') || 'https://andrespiedra.netlify.app';
+
 const {
-  title = "Andrés Piedra | Integración de Sistemas, Software, Páginas Web y Automatización",
-  description = "Especialista en integración de sistemas y desarrollo de software. Java, Spring Boot, Angular, APIs REST, n8n, páginas web y automatización.",
-  canonical = "https://andrespiedra.netlify.app/"
+  title,
+  description,
+  image = `${siteUrl}/img/webs-y-sistemas inteligentes.jpg`,
+  imageAlt = 'Webverso por Andrés Piedra — Desarrollo web, integración de sistemas y automatización',
+  schema,
 } = Astro.props;
+
+const canonicalURL = new URL(Astro.url.pathname, siteUrl).toString();
+const fullImageURL = image.startsWith('http') ? image : new URL(image, siteUrl).toString();
+
+
+// Grafo base global (Webverso + Andrés Piedra) presente en todo el sitio
+const baseGraph: Record<string, any>[] = [
+  {
+    '@type': 'ProfessionalService',
+    '@id': `${siteUrl}/#webverso`,
+    name: 'Webverso',
+    alternateName: 'Webverso por Andrés Piedra',
+    url: `${siteUrl}/`,
+    logo: `${siteUrl}/img/websysistemasinteligentes.jpg`,
+    description:
+      'Marca comercial especializada en desarrollo web, integración de sistemas, software a medida y automatización de procesos con n8n y WhatsApp.',
+    founder: {
+      '@id': `${siteUrl}/#andres-piedra`,
+    },
+    address: {
+      '@type': 'PostalAddress',
+      addressLocality: 'Quito',
+      addressRegion: 'Pichincha',
+      addressCountry: 'EC',
+    },
+    areaServed: ['EC', 'LatAm'],
+    knowsAbout: [
+      'Desarrollo web',
+      'Integración de sistemas',
+      'Automatización de procesos',
+      'n8n',
+      'WhatsApp Business API',
+      'Software a medida',
+      'APIs REST',
+      'Odoo',
+    ],
+    sameAs: [
+      'https://www.linkedin.com/company/webverso/',
+      'https://www.instagram.com/uniweb25/'
+    ],
+  },
+  {
+    '@type': 'Person',
+    '@id': `${siteUrl}/#andres-piedra`,
+    name: 'Andrés Fernando Piedra',
+    url: `${siteUrl}/`,
+    jobTitle: 'Fundador de Webverso · Desarrollador Full Stack e Integrador de Sistemas',
+    description:
+      'Desarrollador de software con más de 10 años de experiencia en proyectos empresariales con Java, Spring Boot, Angular, APIs REST y automatización. Creador de OrtoAura.',
+    worksFor: {
+      '@id': `${siteUrl}/#webverso`,
+    },
+    knowsAbout: [
+      'Java',
+      'Spring Boot',
+      'Angular',
+      'PostgreSQL',
+      'Docker',
+      'Azure',
+      'Webhooks',
+      'n8n',
+      'Odoo',
+    ],
+    sameAs: [
+      'https://www.linkedin.com/in/andresfernandopiedra/',
+      'https://github.com/FherPie'
+    ],
+  },
+];
+
+// Si la página pasa un schema específico (ej. Service o SoftwareApplication), se une al @graph
+const extraSchemas = schema ? (Array.isArray(schema) ? schema : [schema]) : [];
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [...baseGraph, ...extraSchemas],
+};
 ---
 <!doctype html>
 <html lang="es" data-theme="dark">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="generator" content={Astro.generator} />
     <title>{title}</title>
     <meta name="description" content={description} />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href={canonical} />
+    <link rel="canonical" href={canonicalURL} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet" />
@@ -31,6 +119,30 @@ const {
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
     <link rel="manifest" href="/site.webmanifest" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <!-- Verificación Google Search Console -->
+    <meta name="google-site-verification" content="gqd50rHPxs9Hl0_XlJIG8ssfwZb1bCPs81kQuBXWcp0" />
+    <!-- Open Graph dinámico -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_EC" />
+    <meta property="og:site_name" content="Webverso por Andrés Piedra" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalURL} />
+    <meta property="og:image" content={fullImageURL} />
+    <meta property="og:image:alt" content={imageAlt} />
+
+    <!-- Twitter / X dinámico -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={fullImageURL} />
+
+    <!-- JSON-LD unificado (Webverso + Andrés Piedra + esquema específico de página) -->
+    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+
+    <!-- Slot opcional por si alguna página requiere fuentes o scripts extra en <head> -->
+
     <script is:inline>
       (() => {
         const savedTheme = localStorage.getItem("theme");

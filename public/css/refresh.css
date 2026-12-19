@@ -104,6 +104,7 @@ a { color: inherit; }
 .byme{
   color: var(--text-color);
   font-size: 0.7rem;
+  margin-top: -2px;
 }
 
 

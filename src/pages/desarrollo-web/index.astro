@@ -2,36 +2,26 @@
 import BaseLayout from "../../layouts/BaseLayout.astro";
 const title = "Desarrollo Web en Quito, Ecuador | Andrés Piedra";
 const description = "Desarrollo web en Quito, Ecuador: sitios profesionales, páginas empresariales y aplicaciones web a medida. Diseño adaptable, formularios de contacto y optimización SEO técnica.";
+
+
+const serviceSchema = {
+  '@type': 'Service',
+  name: 'Desarrollo web y aplicaciones web a medida',
+  serviceType: 'Diseño y desarrollo web',
+  provider: {
+    '@id': 'https://andrespiedra.netlify.app',
+  },
+  areaServed: ['Quito', 'Ecuador', 'Latinoamérica'],
+  description:
+    'ACreación de sitios web profesionales, páginas empresariales y aplicaciones web adaptables, con formularios de contacto y fundamentos de SEO técnico.',
+};
 ---
 <BaseLayout
   title={title}
   description={description}
-  canonical="https://andrespiedra.netlify.app/desarrollo-web/"
->
+  schema={serviceSchema} 
+  >
   <Fragment slot="head">
-    <meta property="og:type" content="website" />
-    <meta property="og:locale" content="es_EC" />
-    <meta property="og:site_name" content="Andrés Piedra" />
-    <meta property="og:title" content={title} />
-    <meta property="og:description" content="Sitios web profesionales y aplicaciones web a medida para negocios y empresas." />
-    <meta property="og:url" content="https://andrespiedra.netlify.app/desarrollo-web/" />
-    <meta property="og:image" content="https://andrespiedra.netlify.app/img/ortoaura/dashboardreal.png" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <script type="application/ld+json" set:html={JSON.stringify({
-    "@context": "https://schema.org",
-    "@type": "Service",
-    "name": "Desarrollo web y aplicaciones web a medida",
-    "serviceType": "Diseño y desarrollo web",
-    "description": "Creación de sitios web profesionales, páginas empresariales y aplicaciones web adaptables, con formularios de contacto y fundamentos de SEO técnico.",
-    "provider": {
-      "@type": "Person",
-      "name": "Andrés Fernando Piedra",
-      "url": "https://andrespiedra.netlify.app/",
-      "address": {"@type": "PostalAddress", "addressLocality": "Quito", "addressCountry": "EC"}
-    },
-    "areaServed": {"@type": "Country", "name": "Ecuador"},
-    "url": "https://andrespiedra.netlify.app/desarrollo-web/"
-  })}></script>
     <style is:global>
       .service-wrap{max-width:1000px;margin:0 auto;padding:55px 24px 80px}
     .service-eyebrow{color:var(--secondary-color);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.82rem}
