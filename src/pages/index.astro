@@ -1,36 +1,22 @@
-<!DOCTYPE html>
-<html lang="es" data-theme="dark">
-
-<head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <title>Andrés Piedra | Integración de Sistemas, Software, Páginas Web y Automatización</title>
-    <meta name="description" content="Especialista en integración de sistemas y desarrollo de software. Java, Spring Boot, Angular, APIs REST, n8n, páginas web y automatización. Creador de OrtoAura, plataforma para consultorios odontológicos.">
-    <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://andrespiedra.netlify.app/">
-
-
-    <!-- Open Graph: vista previa al compartir el sitio -->
-    <meta property="og:type" content="website">
-    <meta property="og:locale" content="es_EC">
-    <meta property="og:site_name" content="Andrés Piedra">
-    <meta property="og:title" content="Andrés Piedra | Java, Spring Boot, Angular e Integración de Sistemas">
-    <meta property="og:description" content="Integración de sistemas, desarrollo de software y automatización empresarial. Experiencia con Java, Spring Boot, Angular, APIs REST y n8n.">
-    <meta property="og:url" content="https://andrespiedra.netlify.app/">
-    <meta property="og:image" content="https://andrespiedra.netlify.app/img/ortoaura/dashboardreal.png">
-    <meta property="og:image:width" content="1910">
-    <meta property="og:image:height" content="903">
-    <meta property="og:image:alt" content="Panel de gestión de la plataforma dental OrtoAura, creada por Andrés Piedra">
-
-    <!-- Twitter / X -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Andrés Piedra | Integración de Sistemas y Desarrollo de Software">
-    <meta name="twitter:description" content="Java, Spring Boot, Angular, APIs REST, n8n y automatización empresarial.">
-    <meta name="twitter:image" content="https://andrespiedra.netlify.app/img/ortoaura/dashboardreal.png">
-
-    <!-- Datos estructurados: perfil profesional -->
-    <script type="application/ld+json">
-    {
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+<BaseLayout>
+  <Fragment slot="head">
+    <meta name="google-site-verification" content="gqd50rHPxs9Hl0_XlJIG8ssfwZb1bCPs81kQuBXWcp0" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_EC" />
+    <meta property="og:site_name" content="Andrés Piedra" />
+    <meta property="og:title" content="Andrés Piedra | Java, Spring Boot, Angular e Integración de Sistemas" />
+    <meta property="og:description" content="Integración de sistemas, desarrollo de software y automatización empresarial. Experiencia con Java, Spring Boot, Angular, APIs REST y n8n." />
+    <meta property="og:url" content="https://andrespiedra.netlify.app/" />
+    <meta property="og:image" content="https://andrespiedra.netlify.app/img/ortoaura/dashboardreal.png" />
+    <meta property="og:image:alt" content="Panel de gestión de la plataforma dental OrtoAura, creada por Andrés Piedra" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Andrés Piedra | Integración de Sistemas y Desarrollo de Software" />
+    <meta name="twitter:description" content="Java, Spring Boot, Angular, APIs REST, n8n y automatización empresarial." />
+    <meta name="twitter:image" content="https://andrespiedra.netlify.app/img/ortoaura/dashboardreal.png" />
+    <script type="application/ld+json" set:html={JSON.stringify({
       "@context": "https://schema.org",
       "@type": "Person",
       "name": "Andrés Fernando Piedra",
@@ -65,64 +51,17 @@
         "https://www.linkedin.com/in/andresfernandopiedra",
         "https://github.com/FherPie"
       ]
-    }
-    </script>
-   
-    <meta name="google-site-verification" content="gqd50rHPxs9Hl0_XlJIG8ssfwZb1bCPs81kQuBXWcp0" />
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <script>
+    })}></script>
+  </Fragment>
+  
 
-        (function () {
-            const userTheme = localStorage.getItem("theme")
-            const darkQuery = window.matchMedia("(prefers-color-scheme: dark)");
-
-            if (userTheme === "dark" || (!userTheme && darkQuery.matches)) {
-                setTheme("dark");
-            }
-            darkQuery.addEventListener("change", function (e) {
-                if (!localStorage.getItem("theme"))
-                    setTheme(e.matches ? "dark" : "light")
-            })
-
-            function setTheme(newTheme) {
-                document.documentElement.setAttribute("data-theme", newTheme);
-            }
-
-            window.__setUserTheme= function(newTheme){
-               document.documentElement.setAttribute("data-theme", newTheme);
-               localStorage.setItem("theme", newTheme);
-            }
-
-        })();
-
-
-    </script>
-    <link rel="preconnect" href="https://fonts.gstatic.com" />
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css" />
-    <link rel="stylesheet" href="css/main.css">
-    <link rel="stylesheet" href="css/navbar.css">
-    <link rel="stylesheet" href="css/profile.css">
-    <link rel="stylesheet" href="css/skills.css">
-    <link rel="stylesheet" href="css/experiences.css">
-    <link rel="stylesheet" href="css/contact.css">
-    <link rel="stylesheet" href="css/animated.css">
-    <link rel="stylesheet" href="css/ortoaura.css"> <link rel="stylesheet" href="css/refresh.css">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-    <link rel="manifest" href="/site.webmanifest">
-</head>
-
-<body>
-
-    <header class="topheader">
+  <header class="topheader">
         <nav class="topnav">
             <a href="#" class="logo">
-                <img src="img/andres-piedra-desarrollador-web.jpg" height="50px" width="50px" alt="Andrés Piedra, desarrollador Web" />
-                <div>
-                    Andrés Piedra <br />
-                    Desarrollador Web
+                <img src="img/webs-y-sistemas-inteligentes.webp" height="50px" width="50px" alt="Andrés Piedra, desarrollador Web" />
+                <div>Webverso
+                 <br />
+                  <span class="byme">by Andrés Piedra </span>
                 </div>
             </a>
 
@@ -132,11 +71,9 @@
                 </button>
                 <li><a href="#profile" class="selected">Inicio</a></li>
                 <li><a href="#solutions">Soluciones</a></li>
-                    <li><a href="desarrollo-web/">Desarrollo web</a></li>
-
                 <li><a href="#projects">Proyectos</a></li>
                             <li><a href="#ortoaura">OrtoAura</a></li>
-                <li><a href="#about">Sobre mí</a></li>
+                <li><a href="#about">Quién está detrás</a></li>
                 <li><a href="#contact">Contacto</a></li>
             </ul>
             <button class="dark-mode-btn" aria-label="Activar modo oscuro">
@@ -163,7 +100,7 @@
         </nav>
     </header>
 
-    <div class="horizontal-padding vertical-padding ">
+  <div class="horizontal-padding vertical-padding ">
         <section class="profile fadeInUp-block" id="profile">
             <div class="profile-info">
                 <p class="hero-eyebrow">AHORRA TIEMPO O DINERO CON SISTEMAS Y/O AUTOMATIZACIONES</p>
@@ -175,11 +112,9 @@
                     Ayudo a empresas y negocios a simplificar su operación mediante software web, integraciones y automatización web.
                     Combino experiencia en desarrollo empresarial con la creación de productos digitales propios.
                 </p>
-
                 <div class="hero-actions">
-                    <a class="btn btn-whatsapp" href="https://wa.me/593995215112" target="_blank">Whatsapp Link</a>
+                    <a class="btn btn-whatsapp" href="https://wa.me/593995215112" target="_blank">Cotizar por WhatsApp</a>
                     <a class="btn btn-primary" href="#solutions">Conoce mis soluciones</a>
-                    <a class="btn btn-ghost" href="CV_Andres_Piedra_Integracion_Sistemas.pdf" download>Experiencia Empresarial</a>
                 </div>
 
                 <ul class="hero-stats">
@@ -201,8 +136,6 @@
             </span>
         </section>
     </div>
-
-
 
     <section class="solutions-section horizontal-padding vertical-padding" id="solutions">
         <div class="section-wrap">
@@ -252,7 +185,7 @@
             <p class="section-intro">Experiencia construyendo aplicaciones empresariales e integraciones para distintos contextos.</p>
             <div class="project-grid">
                 <article class="project-card">
-                    <img src="img/ortoaura/dashboardreal.png" alt="Panel principal de OrtoAura" loading="lazy">
+                    <img src="/img/ortoaura/dashboardreal.png" alt="Panel principal de OrtoAura" loading="lazy">
                     <div class="project-content"><span class="project-type">Producto propio · Salud</span><h3>OrtoAura</h3>
                     <p>Plataforma de gestión para clínicas dentales, desde pacientes e historial clínico hasta agenda y finanzas.</p>
                     <a href="#ortoaura" class="text-link">Ver producto ↗</a></div>
@@ -261,27 +194,18 @@
                     <div class="project-symbol">API</div>
                     <div class="project-content"><span class="project-type">Integración empresarial</span><h3>Sistemas conectados</h3>
                     <p>Experiencia con Java, Spring Boot, APIs REST, webhooks, n8n, WhatsApp, Odoo y arquitectura de eventos.</p>
-                                 <a class="link-whatsapp" href="https://wa.me/593995215112" target="_blank">
-                    Contactar por WhatsApp ↗</a> <br>
-<br>
                     <a href="#contact" class="text-link">Conversar sobre integración ↗</a></div>
                 </article>
                <article class="project-card project-text-card">
                     <div class="project-symbol">WEB</div>
                     <div class="project-content"><span class="project-type">Desarrollo web</span><h3>Páginas y aplicaciones</h3>
                     <p>Experiencia con HTML, CSS, JavaScript, React, Vue.js y desarrollo de interfaces de usuario.</p>
-                                 <a class="link-whatsapp" href="https://wa.me/593995215112" target="_blank">
-                    Contactar por WhatsApp ↗</a> <br>
-<br>
                     <a href="#contact" class="text-link">Conversar sobre desarrollo web ↗</a></div>
                 </article>
                     <article class="project-card project-text-card">
                     <div class="project-symbol">N8N</div>
                     <div class="project-content"><span class="project-type">Automatización</span><h3>Flujos de trabajo</h3>
                     <p>Experiencia con n8n para crear flujos de trabajo automatizados entre diferentes aplicaciones y servicios.</p>
-                                 <a class="link-whatsapp" href="https://wa.me/593995215112" target="_blank">
-                    Contactar por WhatsApp ↗</a> <br>
-<br>
                     <a href="#contact" class="text-link">Conversar sobre automatización ↗</a></div>
                 </article>
             </div>
@@ -291,7 +215,7 @@
         <section class="ortoaura" id="ortoaura">
         <div class="ortoaura-inner horizontal-padding vertical-padding">
             <header class="ortoaura-header fadeInUp-block">
-                <img class="ortoaura-logo" src="img/ortoaura/logo.png" alt="Logo de Ortoaura" width="72" height="72" />
+                <img class="ortoaura-logo" src="/img/ortoaura/logo.png" alt="Logo de Ortoaura" width="72" height="72" />
                 <p class="section-eyebrow">Producto propio</p>
                 <h2 class="ortoaura-title">Ortoaura</h2>
                 <p class="ortoaura-tagline">Software de gestión dental: pacientes, agenda, historial clínico,
@@ -302,28 +226,24 @@
                 </div> -->
 
                                 <div class="hero-actions center">
-
-                           
                     <a class="btn btn-primary" href="https://www.ortoaura.app"
                         target="_blank" rel="noopener">Ver demo en vivo ↗</a>
-                                       <a class="btn btn-ghost" href="https://www.ortoaura.app/beta"
-                        target="_blank" rel="noopener">Ver página informativa ↗</a>
                 </div>
             </header>
 
             <div class="ortoaura-showcase fadeInUp-block">
                 <figure class="shot shot-main">
                     <div class="shot-bar"><i></i><i></i><i></i></div>
-                    <img src="img/ortoaura/dashboardreal.png" alt="Dashboard de Ortoaura con citas del día y finanzas" loading="lazy" />
+                    <img src="/img/ortoaura/dashboardreal.png" alt="Dashboard de Ortoaura con citas del día y finanzas" loading="lazy" />
                 </figure>
                 <figure class="shot">
                     <div class="shot-bar"><i></i><i></i><i></i></div>
-                    <img src="img/ortoaura/citas_agenda.png" alt="Agenda de citas de Ortoaura" loading="lazy" />
+                    <img src="/img/ortoaura/citas_agenda.png" alt="Agenda de citas de Ortoaura" loading="lazy" />
                     <figcaption>Agenda de citas</figcaption>
                 </figure>
                 <figure class="shot">
                     <div class="shot-bar"><i></i><i></i><i></i></div>
-                    <img src="img/ortoaura/historial_clinico.png" alt="Historial clínico del paciente en Ortoaura" loading="lazy" />
+                    <img src="/img/ortoaura/historial_clinico.png" alt="Historial clínico del paciente en Ortoaura" loading="lazy" />
                     <figcaption>Historial clínico</figcaption>
                 </figure>
             </div>
@@ -345,13 +265,12 @@
             </div>
         </div>
     </section>
-
-    
     <section class="experiences" id="experience">
 
         <svg class="wave" viewBox="0 0 1400 54" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M-15.0079 22.92C354.732 63.38 953.596 -55.05 1437.13 45.63L1400 55H6.55479e-05L-15.0079 22.92Z"
                 fill="currentColor" />
+
         </svg>
 
         <div class="experiences-body">
@@ -457,21 +376,15 @@
 
 
             </div>
-
-
         </div>
-
-        </div>
-
-
         <svg class="wave wave-botom" viewBox="0 0 1400 54" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M-15.0079 22.92C354.732 63.38 953.596 -55.05 1437.13 45.63L1400 55H6.55479e-05L-15.0079 22.92Z"
                 fill="currentColor" />
 
         </svg>
-                    <a class="profile-btn fadeInUp-block bounce-block" href="CV_Andres_Piedra_Integracion_Sistemas.pdf" download>Descargar cv</a>
+                    <a class="profile-btn fadeInUp-block bounce-block" href="/CV_Andres_Piedra_Integracion_Sistemas.pdf" download>Descargar cv</a>
 
-        <!-- <img src="img/wave.svg" alt="division" class="wave wave-botom" /> -->
+        <!-- <img src="/img/wave.svg" alt="division" class="wave wave-botom" /> -->
     </section>
 
 
@@ -545,14 +458,14 @@
                 <button type="submit" class="contact-form-submit">Enviar</button>
             </form>
 
-            <a class="link-whatsapp" href="https://wa.me/593995215112" target="_blank" rel="noopener">Contactar por WhatsApp ↗</a>
+            <a class="contact-whatsapp" href="https://wa.me/593995215112" target="_blank" rel="noopener">Contactar por WhatsApp ↗</a>
             <nav class="social">
                 <ul class="social-list">
                     <li class="social-item">
-                        <a href="https://github.com/FherPie"><img src="img/social/github.svg" alt="Perfil de GitHub"></a>
+                        <a href="https://github.com/FherPie"><img src="/img/social/github.svg" alt="Perfil de GitHub"></a>
                     </li>
                     <li class="social-item">
-                        <a href="https://www.linkedin.com/in/andresfernandopiedra"><img src="img/social/linkedin.svg"
+                        <a href="https://www.linkedin.com/in/andresfernandopiedra"><img src="/img/social/linkedin.svg"
                                 alt="Perfil de LinkedIn"></a>
                     </li>
                 </ul>
@@ -562,10 +475,9 @@
 
 
 
-    <script src="js/app.js" async defer></script>
+    <script is:inline src="/js/app.js" async defer></script>
 
 
 
-</body>
 
-</html>
+</BaseLayout>

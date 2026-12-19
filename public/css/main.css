@@ -1,0 +1,148 @@
+:root{
+    --theme-color: rgba(213, 213, 213, 0.647);
+    /* --primary-color: rgb(0, 107, 200); */
+    --primary-color: #0e7c7b;
+   /*  --primary-color: black;*/
+    --secondary-color: #3cc4dc;
+    --text-color-inverse: white;
+    --text-color: black;
+    --navbar-shallow-color: #e5e5e5;
+    --menu-mobile-background-color: #3A4460;
+    --accent-color: var(--primary-color);
+    --primary-color-inverse: black;
+    --navbar-shadow: 0 4px 5px #e5e5e5;
+    --tag-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+    --transition: 0.2s ease-in-out;
+    color-scheme: light;
+
+  }
+
+  /* @media (prefers-color-scheme: dark) { */
+  :root[data-theme="dark"] {
+    --theme-color: #0f172a;
+    --primary-color: #0b4a4b;
+    --secondary-color: #792EFF;
+    --text-color: rgba(255, 255, 255, 0.87);
+    --text-color-inverse: var(--text-color);
+    --menu-mobile-background-color: #18213e;
+    --accent-color: var(--secondary-color);
+    --navbar-shadow: 0 1px rgba(51, 65, 85, 0.8);
+    --tag-shadow: 0 0 0 1px #ffffff;
+    color-scheme: dark;
+    
+  }
+/* } */
+
+form {
+  color-scheme: light;
+}
+
+* {
+  transition: background-color var(--transition), box-shadow var(--transition);
+}
+
+svg {
+  transition: color var(--transition);
+}
+
+
+  html{
+    scroll-behavior: smooth !important;
+  }
+
+section[id]{
+    scroll-margin-top: 70px;
+}
+
+body{
+  font-family: "Montserrat", sans-serif;
+  background-color: var(--theme-color);
+  color: var(--text-color);
+  padding-top: 80px;
+}
+
+
+a{
+    text-decoration:none;
+    color: var(--text-color);
+}
+
+.horizontal-padding {
+    padding-left: 25px;
+    padding-right: 25px;
+  }
+  .vertical-padding {
+    padding-top: 25px;
+    padding-bottom: 25px;
+  }
+
+
+
+  @media (min-width: 950px) {
+    .horizontal-padding {
+        padding-left: 70px;
+        padding-right: 70px;
+      }
+      .vertical-padding {
+        padding-top: 70px;
+        padding-bottom: 70px;
+      }
+    
+
+  }
+
+
+
+table{
+    border-collapse: collapse;
+    border: none;
+}
+
+table.principal{
+    height: 1024px;
+}
+
+table.principal>tbody>tr>td:first-child{
+    width: 85%;
+    padding: 0px 40px 0px 30px;
+    font-size: smaller;
+    vertical-align: text-top;
+    display: inline-block;
+}
+
+
+table.principal>tbody>tr>td:nth-child(2){
+    width: 25%;
+    color: white; 
+    background-color: rgb(42, 157, 143); 
+    padding: 20px 50px ;
+    vertical-align: text-top;
+    border-radius: 0px 0px 40px 40px ;
+    font-size: smaller;
+ 
+}
+
+.titleGreen{
+    color: var(--primary-color);
+}
+
+table.habilidades{
+    width: 100%;
+}
+
+table.habilidades>tbody>tr>td{
+   padding: 2px 0px 10px 0px;
+}
+
+.pill{
+    border-radius: 40px;
+    background-color:  rgb(42, 157, 143);
+    color: white;
+    padding: 5px;
+    display: inline-block;
+}
+
+
+.profile-title-highlight{
+    color: var(--primary-color);
+}
