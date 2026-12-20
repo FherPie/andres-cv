@@ -1,19 +1,22 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
-const title = "Desarrollo Web en Quito, Ecuador | Andrés Piedra";
+const title = "Desarrollo Web en Quito, Ecuador | Webverso por Andrés Piedra";
 const description = "Desarrollo web en Quito, Ecuador: sitios profesionales, páginas empresariales y aplicaciones web a medida. Diseño adaptable, formularios de contacto y optimización SEO técnica.";
 
 
 const serviceSchema = {
   '@type': 'Service',
-  name: 'Desarrollo web y aplicaciones web a medida',
-  serviceType: 'Diseño y desarrollo web',
+  name: 'Desarrollo Web y Aplicaciones a Medida en Quito, Ecuador',
+  serviceType: 'Diseño y desarrollo de páginas web y sistemas web',
   provider: {
-    '@id': 'https://andrespiedra.netlify.app',
+    '@id': 'https://netlify.app',
   },
-  areaServed: ['Quito', 'Ecuador', 'Latinoamérica'],
+  areaServed: [
+    { '@type': 'City', name: 'Quito' },
+    { '@type': 'Country', name: 'Ecuador' },
+  ],
   description:
-    'ACreación de sitios web profesionales, páginas empresariales y aplicaciones web adaptables, con formularios de contacto y fundamentos de SEO técnico.',
+    'Diseño y desarrollo de páginas web empresariales, landing pages y aplicaciones web a medida optimizadas para SEO y conversión por WhatsApp.',
 };
 ---
 <BaseLayout
@@ -41,13 +44,15 @@ const serviceSchema = {
     </style>
   </Fragment>
   
-<header class="topheader"><nav class="topnav"><a class="logo" href="/"><img src="/img/foto5.jpg" width="50" height="50" alt=""> <span>Andrés Fernando Piedra<br>Integración de Sistemas y Desarrollo</span></a><a class="service-btn secondary" href="/">Volver al inicio</a></nav></header>
+<header class="topheader"><nav class="topnav"><a class="logo" href="/">
+  <img src="/img/webverso-paginas-web.webp" alt="Desarollado de paginas web en Quito Ecuador" width="50" height="50" alt=""> 
+  <span>Webverso<br><p class="byme">Webs y Sistemas Inteligentes por Andrés Piedra</p> </span></a><a class="service-btn secondary" href="/">Volver al inicio</a></nav></header>
 <main class="service-wrap">
   <nav class="breadcrumb" aria-label="Migas de pan"><a href="/">Inicio</a> / Desarrollo web</nav>
   <section class="service-hero">
     <p class="service-eyebrow">Desarrollo web · Quito · Ecuador</p>
     <h1>Desarrollo web profesional para impulsar tu negocio</h1>
-    <p class="service-lead">Creo sitios web profesionales y aplicaciones web a medida para negocios y empresas que necesitan presentar sus servicios, recibir consultas y digitalizar procesos. Trabajo con diseño adaptable, tecnologías modernas y fundamentos de SEO técnico.</p>
+    <p class="service-lead">En Webverso diseñamos y desarrollamos sitios web a medida para negocios y empresas que necesitan presentar sus servicios, recibir consultas y digitalizar procesos. Trabajo con diseño adaptable, tecnologías modernas y fundamentos de SEO técnico.</p>
     <div class="service-actions"><a class="service-btn" href="https://wa.me/593995215112?text=Hola%20Andr%C3%A9s%2C%20quiero%20consultar%20sobre%20desarrollo%20web." target="_blank" rel="noopener">Consultar por WhatsApp</a><a class="service-btn secondary" href="/#projects">Ver proyectos</a></div>
   </section>
   <section>
