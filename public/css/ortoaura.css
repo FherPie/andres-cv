@@ -29,9 +29,8 @@
   border: 2px solid var(--accent-color);
   transition: transform var(--transition), box-shadow var(--transition), background-color var(--transition);
 }
-.btn:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(14, 124, 123, 0.3); }
-.btn-primary { background: var(--primary-color); border-color: var(--primary-color); color: #fff; }
-:root[data-theme="dark"] .btn-primary { background: var(--secondary-color); border-color: var(--secondary-color); color: #062b2c; }
+.btn:hover { transform: translateY(-2px); box-shadow: 0 8px 20px color-mix(in srgb, var(--brand-primary) 30%, transparent); }
+.btn-primary { background: var(--btn-primary-bg); border-color: var(--btn-primary-bg); color: var(--btn-primary-text); }
 .btn-ghost { background: transparent; color: var(--accent-color); }
 
 .hero-stats { list-style: none; padding: 0; margin: 8px 0 24px; display: flex; gap: 24px; justify-content: center; flex-wrap: wrap; }
@@ -45,9 +44,9 @@
 
 /* Ortoaura */
 .ortoaura {
-  background: linear-gradient(180deg, rgba(14, 124, 123, 0.08), rgba(60, 196, 220, 0.12));
-  border-top: 1px solid rgba(14, 124, 123, 0.2);
-  border-bottom: 1px solid rgba(14, 124, 123, 0.2);
+  background: var(--brand-tint);
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
 }
 .ortoaura-inner { max-width: 1100px; margin: 0 auto; }
 .ortoaura-header { text-align: center; max-width: 720px; margin: 0 auto 40px; }
@@ -61,11 +60,11 @@
   background: var(--theme-color);
   border-radius: 14px;
   overflow: hidden;
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
-  border: 1px solid rgba(14, 124, 123, 0.25);
+  box-shadow: 0 12px 30px color-mix(in srgb, var(--text-primary) 18%, transparent);
+  border: 1px solid var(--border-subtle);
 }
 .shot img { display: block; width: 100%; height: auto; }
-.shot-bar { display: flex; gap: 6px; padding: 10px 14px; background: rgba(14, 124, 123, 0.12); }
+.shot-bar { display: flex; gap: 6px; padding: 10px 14px; background: var(--brand-tint); }
 .shot-bar i { width: 10px; height: 10px; border-radius: 50%; background: var(--accent-color); opacity: 0.5; }
 .shot figcaption { padding: 10px 14px; font-weight: 700; font-size: 14px; }
 
@@ -74,8 +73,8 @@
   background: var(--theme-color);
   border-radius: 14px;
   padding: 20px;
-  border-left: 4px solid var(--secondary-color);
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  border-left: 4px solid var(--brand-primary);
+  box-shadow: 0 4px 14px color-mix(in srgb, var(--text-primary) 8%, transparent);
 }
 .ortoaura-features h3 { margin: 0 0 6px; font-size: 17px; color: var(--accent-color); }
 .ortoaura-features p { margin: 0; font-size: 14px; line-height: 1.45; }
@@ -91,9 +90,9 @@
   border-radius: 999px;
   font-weight: 600;
   font-size: 14px;
-  background: rgba(14, 124, 123, 0.12);
-  border: 1px solid rgba(14, 124, 123, 0.35);
-  color: var(--accent-color);
+  background: var(--brand-tint);
+  border: 1px solid var(--border-subtle);
+  color: var(--brand-primary);
 }
 
 /* Skills agrupadas */

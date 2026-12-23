@@ -15,11 +15,11 @@
   /* Configuración de la animación: nombre, duración, suavizado y estado final */
   animation: fadeInUp 0.6s ease-out forwards; 
   
-  /* Estilos visuales del bloque (opcional) 
-  background-color: #ffffff;
+  /* Estilos visuales del bloque (opcional)
+  background-color: var(--bg-card);
   padding: 20px;
   border-radius: 8px;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);*/
+  box-shadow: 0 4px 6px color-mix(in srgb, var(--text-primary) 10%, transparent);*/
 }
 
 
@@ -43,10 +43,10 @@
   
   /* Estilos visuales del bloque (opcional) 
   display: inline-block;
-  background-color: #f0f4f8;
+  background-color: var(--bg-subtle);
   padding: 15px 25px;
   border-radius: 30px;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 4px 10px color-mix(in srgb, var(--text-primary) 10%, transparent);
   font-family: sans-serif;*/
 }
 
@@ -60,7 +60,7 @@
 
 @keyframes blink-caret {
   from, to { border-color: transparent; }
-  50% { border-color: #007bff; } /* Color del cursor */
+  50% { border-color: var(--brand-primary); }
 }
 
 /* 2. Aplicar la animación al bloque de texto */
@@ -70,7 +70,7 @@
   font-weight: bold;
   white-space: nowrap;      /* Evita que el texto salte de línea */
   overflow: hidden;         /* Oculta las letras antes de ser escritas */
-  border-right: 3px solid #007bff; /* Simula el cursor de texto */
+  border-right: 3px solid var(--brand-primary);
   
   /* Ajusta el ancho al número exacto de caracteres (incluyendo espacios). 
      "Código CSS limpio y rápido." tiene 28 caracteres. */
@@ -86,10 +86,10 @@
 
 /* Estilo del bloque contenedor (opcional) */
 .contenedor-tarjeta {
-  background-color: #f8f9fa;
+  background-color: var(--bg-subtle);
   padding: 30px;
   border-radius: 8px;
-  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+  box-shadow: 0 4px 6px color-mix(in srgb, var(--text-primary) 5%, transparent);
   display: inline-block;
 }
 
