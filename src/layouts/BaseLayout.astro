@@ -94,7 +94,7 @@ const jsonLd = {
 };
 ---
 <!doctype html>
-<html lang="es" data-theme="dark">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -145,21 +145,6 @@ const jsonLd = {
 
     <!-- Slot opcional por si alguna página requiere fuentes o scripts extra en <head> -->
 
-    <script is:inline>
-      (() => {
-        const savedTheme = localStorage.getItem("theme");
-        const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-        if (savedTheme === "dark" || (!savedTheme && prefersDark)) {
-          document.documentElement.setAttribute("data-theme", "dark");
-        } else if (savedTheme === "light") {
-          document.documentElement.setAttribute("data-theme", "light");
-        }
-        window.__setUserTheme = (theme) => {
-          document.documentElement.setAttribute("data-theme", theme);
-          localStorage.setItem("theme", theme);
-        };
-      })();
-    </script>
     <slot name="head" />
   </head>
   <body>
