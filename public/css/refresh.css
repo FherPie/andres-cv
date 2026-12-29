@@ -22,32 +22,7 @@ body {
 .menu a::after { background: var(--brand-primary); height: 3px; }
 .menu a:hover,
 .menu a.selected { color: var(--brand-primary); }
-
-.profile { max-width: 1160px; min-height: 570px; gap: 50px; }
-.profile-info { max-width: 690px; }
-.hero-eyebrow,
 .section-eyebrow { color: var(--brand-primary); }
-.profile-title {
-  color: var(--text-primary);
-  font-size: clamp(42px, 6vw, 76px);
-  line-height: 1.06;
-  letter-spacing: -.045em;
-  max-width: 720px;
-}
-.profile-title span { color: var(--brand-primary); }
-.hero-role { color: var(--text-secondary); }
-.hero-role span,
-.hero-brand { color: var(--brand-primary); }
-.hero-brand { border-color: var(--brand-primary); }
-.profile-details { color: var(--text-secondary); max-width: 620px; }
-.profile-img {
-  object-fit: cover;
-  max-width: 300px;
-  border-radius: 26px;
-  border: 1px solid var(--border-subtle);
-  box-shadow: 0 25px 80px color-mix(in srgb, var(--brand-primary) 12%, transparent);
-}
-.profile-img-line { height: 6px; background: var(--brand-primary); border-radius: 20px; }
 
 .btn { border-radius: 12px; }
 .btn-primary {
@@ -59,8 +34,6 @@ body {
 .btn-ghost { border-color: var(--border-subtle); color: var(--brand-primary); }
 .btn-whatsapp { background: var(--whatsapp-green); border-color: var(--whatsapp-green); color: var(--btn-primary-text); }
 .btn:hover { box-shadow: 0 12px 35px color-mix(in srgb, var(--brand-primary) 18%, transparent); }
-.hero-stats strong { color: var(--brand-primary); }
-
 .section-wrap { max-width: 1160px; margin: 0 auto; }
 .section-title {
   font-size: clamp(30px, 4vw, 46px);
@@ -186,12 +159,6 @@ body {
   .project-grid,
   .about-panel { grid-template-columns: 1fr; }
   .about-panel { gap: 12px; }
-  .profile { gap: 24px; }
-}
-
-@media (min-width: 950px) {
-  .profile { padding-top: 35px; padding-bottom: 35px; }
-  .profile-img { max-width: 350px; object-fit: cover; }
 }
 
 .byme {
@@ -199,5 +166,3 @@ body {
   font-size: .7rem;
   margin-top: -2px;
 }
-
-.profile-btn { color: var(--btn-primary-text) !important; }

@@ -1,5 +1,5 @@
 /* Hero */
-.hero-eyebrow, .section-eyebrow {
+.section-eyebrow {
   font-size: 13px;
   font-weight: 700;
   letter-spacing: 0.14em;
@@ -7,18 +7,6 @@
   color: var(--accent-color);
   margin: 0 0 12px;
 }
-
-.hero-role {
-  font-size: 20px;
-  font-weight: 500;
-  line-height: 1.5;
-  margin: 16px 0 0;
-}
-.hero-role span { color: var(--accent-color); font-weight: 700; }
-.hero-brand { color: var(--accent-color); font-weight: 700; border-bottom: 2px solid var(--secondary-color); }
-
-.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin: 24px 0; }
-.hero-actions.center { justify-content: center; }
 
 .btn {
   display: inline-block;
@@ -32,15 +20,6 @@
 .btn:hover { transform: translateY(-2px); box-shadow: 0 8px 20px color-mix(in srgb, var(--brand-primary) 30%, transparent); }
 .btn-primary { background: var(--btn-primary-bg); border-color: var(--btn-primary-bg); color: var(--btn-primary-text); }
 .btn-ghost { background: transparent; color: var(--accent-color); }
-
-.hero-stats { list-style: none; padding: 0; margin: 8px 0 24px; display: flex; gap: 24px; justify-content: center; flex-wrap: wrap; }
-.hero-stats li { display: flex; flex-direction: column; }
-.hero-stats strong { font-size: 24px; color: var(--accent-color); }
-.hero-stats span { font-size: 13px; opacity: 0.8; }
-
-.profile-details.english { font-size: 15px; opacity: 0.8; font-style: italic; }
-
-.profile-details { font-size: 18px; }
 
 /* Ortoaura */
 .ortoaura {
@@ -108,9 +87,6 @@
 .skills-group h3 { margin: 0; color: var(--accent-color); text-transform: uppercase; letter-spacing: 0.08em; font-size: 15px; }
 
 @media (min-width: 950px) {
-  .hero-actions, .hero-stats { justify-content: flex-start; }
-  .profile-details { font-size: 20px; }
-  .profile-details.english { font-size: 16px; }
   .ortoaura-title { font-size: 56px; }
   .ortoaura-showcase { grid-template-columns: 1fr 1fr; }
   .shot-main { grid-column: 1 / -1; }
