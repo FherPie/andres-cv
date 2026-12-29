@@ -105,6 +105,7 @@ body {
 .project-card { padding: 0; overflow: hidden; }
 .project-card > img { display: block; width: 100%; height: 260px; object-fit: cover; object-position: top; }
 .project-content { padding: 24px; }
+.ortoaura-project-link { display: block; }
 .project-type { color: var(--brand-primary); font-size: 12px; text-transform: uppercase; letter-spacing: .12em; font-weight: 700; }
 .project-symbol {
   min-height: 260px;

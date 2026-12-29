@@ -1,0 +1,100 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+
+const title = "OrtoAura | Gestión para clínicas dentales";
+const description = "Conoce OrtoAura, software de gestión dental para pacientes, agenda, historial clínico, tratamientos, presupuestos y finanzas.";
+---
+<BaseLayout title={title} description={description}>
+  <Fragment slot="head">
+    <style is:global>
+      .ortoaura-page {
+        width: 100%;
+      }
+
+      .ortoaura-page-nav {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        padding: 14px 24px;
+      }
+
+      .ortoaura-page-nav .logo {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .ortoaura-page-nav .logo img {
+        width: 50px;
+        height: 50px;
+      }
+
+      .ortoaura-back {
+        color: var(--brand-primary);
+        font-weight: 700;
+      }
+    </style>
+  </Fragment>
+
+  <header class="topheader">
+    <nav class="topnav ortoaura-page-nav">
+      <a href="/" class="logo">
+        <img src="/img/webverso-logo.png" alt="Webverso" width="50" height="50" />
+        <span>Webverso<br /><span class="byme">Webs y Sistemas Inteligentes</span></span>
+      </a>
+      <a class="ortoaura-back" href="/">Volver al inicio</a>
+    </nav>
+  </header>
+
+  <main class="ortoaura-page">
+    <section class="ortoaura" id="ortoaura">
+      <div class="ortoaura-inner horizontal-padding vertical-padding">
+        <header class="ortoaura-header fadeInUp-block">
+          <img class="ortoaura-logo" src="/img/ortoaura/logo.png" alt="Logo de Ortoaura" width="72" height="72" />
+          <p class="section-eyebrow">Producto propio</p>
+          <h1 class="ortoaura-title">Ortoaura</h1>
+          <p class="ortoaura-tagline">Software de gestión dental: pacientes, agenda, historial clínico,
+            tratamientos, presupuestos y finanzas en un solo lugar.</p>
+          <div class="hero-actions center">
+            <a class="btn btn-primary" href="https://www.ortoaura.app"
+              target="_blank" rel="noopener noreferrer">Ver demo en vivo ↗</a>
+          </div>
+        </header>
+
+        <div class="ortoaura-showcase fadeInUp-block">
+          <figure class="shot shot-main">
+            <div class="shot-bar"><i></i><i></i><i></i></div>
+            <img src="/img/ortoaura/dashboardreal.png" alt="Dashboard de Ortoaura con citas del día y finanzas" loading="lazy" />
+          </figure>
+          <figure class="shot">
+            <div class="shot-bar"><i></i><i></i><i></i></div>
+            <img src="/img/ortoaura/citas_agenda.png" alt="Agenda de citas de Ortoaura" loading="lazy" />
+            <figcaption>Agenda de citas</figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="shot-bar"><i></i><i></i><i></i></div>
+            <img src="/img/ortoaura/historial_clinico.png" alt="Historial clínico del paciente en Ortoaura" loading="lazy" />
+            <figcaption>Historial clínico</figcaption>
+          </figure>
+        </div>
+
+        <ul class="ortoaura-features fadeInUp-block">
+          <li><h3>Pacientes e historial</h3><p>Ficha clínica completa y seguimiento por paciente.</p></li>
+          <li><h3>Agenda inteligente</h3><p>Citas por sillón y profesional, con estados en tiempo real.</p></li>
+          <li><h3>Tratamientos y presupuestos</h3><p>Planes de tratamiento y cotizaciones claras para el paciente.</p></li>
+          <li><h3>Cobros y finanzas</h3><p>Ingresos, egresos y balance mensual de toda la clínica.</p></li>
+        </ul>
+
+        <div class="ortoaura-stack fadeInUp-block">
+          <span class="stack-label">Construido con</span>
+          <ul class="chips">
+            <li>Java</li><li>Spring Boot</li><li>Angular</li><li>Angular Material</li>
+            <li>PostgreSQL</li><li>Docker</li>
+          </ul>
+          <p class="ortoaura-role">Mi rol: arquitectura, liderazgo técnico y desarrollo full stack end-to-end.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+</BaseLayout>
