@@ -93,3 +93,8 @@
   .ortoaura-features { grid-template-columns: repeat(4, 1fr); }
   .skills-groups { grid-template-columns: repeat(3, 1fr); }
 }
+
+
+.contact-text {
+    overflow-wrap: anywhere;
+}

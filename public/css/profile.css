@@ -7,7 +7,7 @@
 
 .profile-img {
     display: block;
-    width: 1000px;
+    width: 100%;
     max-width: 400px;
     height: 450px;
     object-fit: contain;
