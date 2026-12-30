@@ -12,8 +12,8 @@ const siteUrl = Astro.site?.toString().replace(/\/$/, '') || 'https://andrespied
 const {
   title,
   description,
-  image = `${siteUrl}/img/webs-y-sistemas inteligentes.jpg`,
-  imageAlt = 'Webverso por Andrés Piedra — Desarrollo web, integración de sistemas y automatización',
+  image = `${siteUrl}/img/webs-y-sistemas inteligentes.webp`,
+  imageAlt = 'Webverso — Desarrollo web, integración de sistemas y automatización',
   schema,
 } = Astro.props;
 
@@ -27,7 +27,7 @@ const baseGraph: Record<string, any>[] = [
     '@type': 'ProfessionalService',
     '@id': `${siteUrl}/#webverso`,
     name: 'Webverso',
-    alternateName: 'Webverso por Andrés Piedra',
+    alternateName: 'Webverso',
     url: `${siteUrl}/`,
     logo: `${siteUrl}/img/websysistemasinteligentes.jpg`,
     description:
@@ -125,7 +125,7 @@ const jsonLd = {
     <!-- Open Graph dinámico -->
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="es_EC" />
-    <meta property="og:site_name" content="Webverso por Andrés Piedra" />
+    <meta property="og:site_name" content="Webverso" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonicalURL} />
