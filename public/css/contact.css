@@ -8,6 +8,13 @@
     gap: 25px;
 }
 
+.social-item{
+  color: var(--secondary-color);
+    background-color: var(--primary-color);
+border-radius: 100px;
+padding: 5px;
+}
+
 .contact p,
 .contact h2,
 .contact ul {

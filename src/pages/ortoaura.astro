@@ -30,10 +30,21 @@ const description = "Conoce OrtoAura, software de gestión dental para pacientes
         height: 50px;
       }
 
-      .ortoaura-back {
-        color: var(--brand-primary);
+        .service-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 13px 22px;
+        border-radius: 8px;
+        background: var(--btn-primary-bg, #18181B);
+        color: var(--btn-primary-text, #FFFFFF);
         font-weight: 700;
+        text-decoration: none;
+        transition: opacity 0.2s ease;
       }
+
+              .service-btn.secondary{background:transparent;border:1px solid var(--secondary-color);color:var(--text-color)}
+
     </style>
   </Fragment>
 
@@ -43,7 +54,7 @@ const description = "Conoce OrtoAura, software de gestión dental para pacientes
         <img src="/img/webverso-logo.png" alt="Webverso" width="50" height="50" />
         <span>Webverso<br /><span class="byme">Webs y Sistemas Inteligentes</span></span>
       </a>
-      <a class="ortoaura-back" href="/">Volver al inicio</a>
+      <a class="service-btn secondary" href="/">← Volver al inicio</a>
     </nav>
   </header>
 
